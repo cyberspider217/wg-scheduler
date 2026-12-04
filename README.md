@@ -7,6 +7,9 @@ Targets **Android 17 (API 37)**, min SDK 33 (Android 13).
 # Disclaimer
 Built from scratch using [Claude Opus 4.6](https://claude.ai) by Anthropic.
 
+# Why? 
+This app was designed to work around daily internet outages from my homelab (i.e. router is turned off). I wanted something that could automatically turn on my homelab VPN on and off, essentially being 'set and forget', hence this app was created.
+
 ## How it works
 
 - Uses `AlarmManager` exact alarms to fire at the configured times daily
