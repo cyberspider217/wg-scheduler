@@ -1,0 +1,180 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.nate.wgscheduler"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="33"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- Control WireGuard tunnels via broadcast intent -->
+12    <uses-permission android:name="com.wireguard.android.permission.CONTROL_TUNNELS" />
+12-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:5:5-88
+12-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:5:22-85
+13
+14    <!-- Schedule exact alarms for on/off times -->
+15    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+15-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:8:5-79
+15-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:8:22-76
+16
+17    <!-- Re-register alarms after reboot -->
+18    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+18-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:11:5-81
+18-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:11:22-78
+19
+20    <!-- Show notification when tunnel is toggled -->
+21    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+21-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:14:5-77
+21-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:14:22-74
+22
+23    <!-- Hold CPU awake briefly so WireGuard processes our broadcast in Doze -->
+24    <uses-permission android:name="android.permission.WAKE_LOCK" />
+24-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:17:5-68
+24-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:17:22-65
+25
+26    <permission
+26-->[androidx.core:core:1.16.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\cb4d44d6e7ee5ad37c30ed8bcc130993\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+27        android:name="com.nate.wgscheduler.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+27-->[androidx.core:core:1.16.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\cb4d44d6e7ee5ad37c30ed8bcc130993\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+28        android:protectionLevel="signature" />
+28-->[androidx.core:core:1.16.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\cb4d44d6e7ee5ad37c30ed8bcc130993\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+29
+30    <uses-permission android:name="com.nate.wgscheduler.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+30-->[androidx.core:core:1.16.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\cb4d44d6e7ee5ad37c30ed8bcc130993\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+30-->[androidx.core:core:1.16.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\cb4d44d6e7ee5ad37c30ed8bcc130993\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+31
+32    <application
+32-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:19:5-50:19
+33        android:allowBackup="false"
+33-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:20:9-36
+34        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+34-->[androidx.core:core:1.16.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\cb4d44d6e7ee5ad37c30ed8bcc130993\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
+35        android:debuggable="true"
+36        android:extractNativeLibs="false"
+37        android:icon="@mipmap/ic_launcher"
+37-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:21:9-43
+38        android:label="@string/app_name"
+38-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:22:9-41
+39        android:supportsRtl="true"
+39-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:23:9-35
+40        android:theme="@style/Theme.WGScheduler" >
+40-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:24:9-49
+41        <activity
+41-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:26:9-34:20
+42            android:name="com.nate.wgscheduler.MainActivity"
+42-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:27:13-41
+43            android:exported="true"
+43-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:28:13-36
+44            android:theme="@style/Theme.WGScheduler" >
+44-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:29:13-53
+45            <intent-filter>
+45-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:30:13-33:29
+46                <action android:name="android.intent.action.MAIN" />
+46-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:31:17-69
+46-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:31:25-66
+47
+48                <category android:name="android.intent.category.LAUNCHER" />
+48-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:32:17-77
+48-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:32:27-74
+49            </intent-filter>
+50        </activity>
+51
+52        <!-- Fires when an alarm triggers -->
+53        <receiver
+53-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:37:9-39:40
+54            android:name="com.nate.wgscheduler.AlarmReceiver"
+54-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:38:13-42
+55            android:exported="false" />
+55-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:39:13-37
+56
+57        <!-- Re-register alarms on boot -->
+58        <receiver
+58-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:42:9-48:20
+59            android:name="com.nate.wgscheduler.BootReceiver"
+59-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:43:13-41
+60            android:exported="true" >
+60-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:44:13-36
+61            <intent-filter>
+61-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:45:13-47:29
+62                <action android:name="android.intent.action.BOOT_COMPLETED" />
+62-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:46:17-79
+62-->C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\src\main\AndroidManifest.xml:46:25-76
+63            </intent-filter>
+64        </receiver>
+65
+66        <activity
+66-->[androidx.compose.ui:ui-tooling-android:1.8.1] C:\Users\nathan\.gradle\caches\9.6.0\transforms\6f6931723a462e060c32e7c3c6c8fb4b\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+67            android:name="androidx.compose.ui.tooling.PreviewActivity"
+67-->[androidx.compose.ui:ui-tooling-android:1.8.1] C:\Users\nathan\.gradle\caches\9.6.0\transforms\6f6931723a462e060c32e7c3c6c8fb4b\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+68            android:exported="true" />
+68-->[androidx.compose.ui:ui-tooling-android:1.8.1] C:\Users\nathan\.gradle\caches\9.6.0\transforms\6f6931723a462e060c32e7c3c6c8fb4b\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+69
+70        <provider
+70-->[androidx.emoji2:emoji2:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\14d3b32332966df9cd5be3e0e34c08ef\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+71            android:name="androidx.startup.InitializationProvider"
+71-->[androidx.emoji2:emoji2:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\14d3b32332966df9cd5be3e0e34c08ef\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+72            android:authorities="com.nate.wgscheduler.androidx-startup"
+72-->[androidx.emoji2:emoji2:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\14d3b32332966df9cd5be3e0e34c08ef\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+73            android:exported="false" >
+73-->[androidx.emoji2:emoji2:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\14d3b32332966df9cd5be3e0e34c08ef\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+74            <meta-data
+74-->[androidx.emoji2:emoji2:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\14d3b32332966df9cd5be3e0e34c08ef\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+75                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+75-->[androidx.emoji2:emoji2:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\14d3b32332966df9cd5be3e0e34c08ef\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+76                android:value="androidx.startup" />
+76-->[androidx.emoji2:emoji2:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\14d3b32332966df9cd5be3e0e34c08ef\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+77            <meta-data
+77-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\84bddc4eba8a86a4d64f54f55f18c970\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:29:13-31:52
+78                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+78-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\84bddc4eba8a86a4d64f54f55f18c970\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:30:17-78
+79                android:value="androidx.startup" />
+79-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\84bddc4eba8a86a4d64f54f55f18c970\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:31:17-49
+80            <meta-data
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+82                android:value="androidx.startup" />
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+83        </provider>
+84
+85        <receiver
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+86            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+87            android:directBootAware="false"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+88            android:enabled="true"
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+89            android:exported="true"
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+90            android:permission="android.permission.DUMP" >
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+92                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+95                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+96            </intent-filter>
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+98                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+101                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nathan\.gradle\caches\9.6.0\transforms\dc779b8d79cb454c14a0ac5d0b71bfb1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+102            </intent-filter>
+103        </receiver>
+104    </application>
+105
+106</manifest>

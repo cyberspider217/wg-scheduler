@@ -1,0 +1,4 @@
+com.nate.wgscheduler.test.app-androidTest-0 C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\build\generated\res\resValues\androidTest\debug
+com.nate.wgscheduler.test.app-mergeDebugAndroidTestResources-1 C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.nate.wgscheduler.test.app-mergeDebugAndroidTestResources-2 C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.nate.wgscheduler.test.app-debugAndroidTest-3 C:\Users\nathan\Downloads\wg-scheduler-v3\wg-scheduler\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
